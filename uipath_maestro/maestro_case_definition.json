@@ -12,7 +12,7 @@
       "entry_actions": [
         {
           "type": "webhook",
-          "url": "https://<YOUR_RAILWAY_URL_HERE>/api/webhooks/maestro/document-verify",
+          "url": "https://global-talent-production.up.railway.app/api/webhooks/maestro/document-verify",
           "method": "POST",
           "body": { "case_id": "{{case.id}}", "action": "start-document-verify", "payload": {} }
         }
@@ -48,7 +48,7 @@
       "assigned_role": "HR Specialist",
       "actions": [
         { "type": "slack_notification", "channel": "hr-team", "template": "document-renewal-needed" },
-        { "type": "webhook", "url": "https://<YOUR_RAILWAY_URL_HERE>/api/webhooks/maestro/document-verify", "method": "POST", "body": { "case_id": "{{case.id}}", "action": "reverify", "payload": {} } }
+        { "type": "webhook", "url": "https://global-talent-production.up.railway.app/api/webhooks/maestro/document-verify", "method": "POST", "body": { "case_id": "{{case.id}}", "action": "reverify", "payload": {} } }
       ],
       "transitions": [
         { "to": "document_verification", "condition": "New documents uploaded" },
@@ -79,7 +79,7 @@
       "entry_actions": [
         {
           "type": "webhook",
-          "url": "https://<YOUR_RAILWAY_URL_HERE>/api/webhooks/maestro/compliance-check",
+          "url": "https://global-talent-production.up.railway.app/api/webhooks/maestro/compliance-check",
           "method": "POST",
           "body": { "case_id": "{{case.id}}", "action": "run-compliance", "payload": {} }
         }
@@ -134,7 +134,7 @@
       "entry_actions": [
         {
           "type": "webhook",
-          "url": "https://<YOUR_RAILWAY_URL_HERE>/api/webhooks/maestro/relocation-guide",
+          "url": "https://global-talent-production.up.railway.app/api/webhooks/maestro/relocation-guide",
           "method": "POST",
           "body": { "case_id": "{{case.id}}", "action": "generate-guide", "payload": {} }
         }
@@ -187,7 +187,7 @@
     {
       "type": "webhook",
       "name": "GlobalTalent API",
-      "base_url": "https://<YOUR_RAILWAY_URL_HERE>",
+      "base_url": "https://global-talent-production.up.railway.app",
       "description": "Python backend server hosting AI agents and case management API"
     },
     {
